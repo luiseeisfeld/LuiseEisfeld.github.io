@@ -4,7 +4,7 @@ permalink: /research/
 author_profile: true
 ---
 
-## [Entry and Acquisitions in Software Markets](https://www.dropbox.com/scl/fi/esotfekyohsl8tx3rn637/Eisfeld_EntryAcquisitions.pdf?rlkey=5rrczm5bv6z02cf129x1b93uo&dl=0) (NEW VERSION, December 2026)
+## [Entry and Acquisitions in Software Markets](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5680662) (new version, December 2026)
 
 _**Best Paper Award**, Doctoral Workshop on the Economics of Digitization, 2023.  **Schumpeter Prize**, Best Student Paper on Antitrust ([ITIF](https://itif.org/publications/2022/03/28/schumpeter-prize-best-student-paper-antitrust/)), 2022. **Finalist**, Lear Young Talent Competition Award, 2021._
 
