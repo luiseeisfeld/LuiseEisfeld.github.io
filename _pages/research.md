@@ -18,6 +18,10 @@ This paper examines how privacy laws affect the market for corporate control. Pr
 
 **Presentations**: Private Markets Conference St. Gallen, Swiss Finance Institute, University of Lausanne, Toulouse School of Economics.
 
+## [The Missing Local Merger Economy]([https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7681844](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7828161)) with [Ulrich Kaiser](https://sites.google.com/view/ulrichkaiser/) and [Reinhold Kesler](https://reinholdkesler.github.io/) (December 2026)
+
+We use comprehensive administrative data on statutory mergers in Switzerland between 2016 and 2025 to document their largely overlooked local nature. Almost half of all mergers occur between firms within 20 minutes of driving time, substantially closer than firms randomly paired within the same industry and year. More than half of these local mergers occur within the same industry. Matching and comparing these transactions with commercial M&A data reveals limited coverage of statutory mergers and their geographic proximity. Our findings reveal a blind spot in commercial M&A data, with implications for measuring market concentration and assessing competition in local markets. 
+
 ## [Asymmetric Price Competition on Hybrid Platforms: Theory and Evidence from Amazon](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7437279) (with [Jun Yan](https://sites.google.com/view/jun-yan) and [Li Yu](https://liyu0510.github.io)) (August 2026)
 
 We study how hybrid platform operation, in which a platform competes with third-party sellers while charging a commission on their sales, shapes pricing incentives. Our model identifies two channels induced by the ad valorem commission – a revenue sharing and a double markup
